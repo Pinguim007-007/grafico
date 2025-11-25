@@ -1,0 +1,28 @@
+
+
+/* =====================
+style.css
+===================== */
+/* Cole em style.css */
+body{
+    margin:0;
+    background:#0f172a;
+    font-family:Arial;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    }
+    .container{
+    width:90%;
+    max-width:700px;
+    background:#14213d;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+    }
+    h1{
+    text-align:center;
+    margin-bottom:20px;
+    }
